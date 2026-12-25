@@ -1,0 +1,6 @@
+# Provenance and release gate
+Original bridge implementation derived from public protocol documentation, not copied from user chat data, bot credentials, or another model provider. Package conventions follow public DSH plugin packaging patterns (no third-party code is vendored). Official OpenAI MCP Events and Secure MCP Tunnel docs determine the event and callback contracts.
+
+Target DSH 0.2.2-rc.5, Node 24.23.0 in the test environment; installed @deepseek-ai/dsh package metadata depends on @deepseek-ai/cordis ~4.1.0. No runtime peer import. Independently reviewed receipt lifecycle races (unsubscribe during verification, stale callback result after refresh, closing with pending send) reproduced against earlier draft and fixed with generation CAS and drain-before-release. Synthetic tests include all three regressions and SMTP uncertainty. No real contact, callback subscription, credential inspection, production installation, or marketplace publication. Actual isolated DSH bundle installation is tested.
+
+Not a marketplace release. Package deliberately private. Marketplace submission and real connection configuration remain separate approvals. No marketplace claim until review and access are verified.
