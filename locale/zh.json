@@ -1,0 +1,4 @@
+{
+  "name": "Dot QQ 桥接",
+  "description": "仅限所有者私聊显式触发，通过真实 Dot MCP Events；默认关闭。"
+}

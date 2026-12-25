@@ -1,0 +1,65 @@
+{
+  "name": "dsh-dot-qq-bridge",
+  "version": "0.1.1",
+  "description": "Owner-only QQ messages to real OpenAI Dot through MCP Events; local DSH bundle",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "lib/*.mjs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PROVENANCE.md"
+  ],
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": "0.2.2-rc.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "qq",
+    "onebot",
+    "mcp",
+    "dot"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check lib/core.mjs && node --check lib/bridge.mjs && node --check lib/dotmail.mjs",
+    "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "pack:artifact": "npm run check && npm test && mkdir -p dist && npm pack --offline --ignore-scripts --pack-destination dist"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dieWehmut/qq-dot.git"
+  },
+  "homepage": "https://github.com/dieWehmut/qq-dot#readme",
+  "bugs": {
+    "url": "https://github.com/dieWehmut/qq-dot/issues"
+  }
+}

@@ -1,0 +1,6 @@
+# Default disabled; install into isolated test profile first.
+- insert:
+    - id: dsh-dot-qq-bridge
+      name: dsh-dot-qq-bridge
+      config: {}
+

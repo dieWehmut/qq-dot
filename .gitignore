@@ -1,0 +1,11 @@
+dist/
+node_modules/
+*.log
+*.tgz
+state/
+.env*
+
+
+.dsh-smoke/
+.install-smoke/
+.npm-test-cache/
